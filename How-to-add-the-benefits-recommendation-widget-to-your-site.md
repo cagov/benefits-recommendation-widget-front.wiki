@@ -9,10 +9,12 @@ The javascript is small (xkb) and designed not to interfere with any page render
 
 1. If you want you can place both the component and the javascript together:
 	
-	```
-	<code for widget here />
-	<script type="module" async defer src="wherever we keep the js"></script>
-	```
+```
+<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
+<script type="module" async defer src="https://d10ygj8d5tvdkv.cloudfront.net/index.js"></script>
+```
+
+The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version.
 
 2. If you have a js build system and want to include our javascript in that bundle you can do so via:
 	
@@ -26,6 +28,6 @@ The javascript is small (xkb) and designed not to interfere with any page render
 	
 	Then when you place only the custom element HTML tag in your page where you want it to appear:
 	
-	```
-	<code for widget here />
-	```
+```
+<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
+```
