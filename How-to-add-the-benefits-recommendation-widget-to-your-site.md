@@ -1,3 +1,10 @@
+The benefits recommendation widget provides a small set of recommended benefits and can be integrated into any site:
+
+<img width="831" alt="Screen Shot 2022-09-28 at 3 31 34 PM" src="https://user-images.githubusercontent.com/353360/192900244-61c92048-27f0-47fb-96c2-0a2d713b3e98.png">
+
+
+## How to integrate the widget code into your site
+
 There are two parts to the benefits recommendation widget:
 
 - The custom element HTML tag
