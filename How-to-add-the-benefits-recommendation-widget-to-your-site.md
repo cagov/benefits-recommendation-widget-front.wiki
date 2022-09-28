@@ -21,12 +21,12 @@ You can choose which method you want to use to integrate the widget into your si
 
 1. If you want you can place both the component and the javascript together:
 	
-```
-<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
-<script type="module" async defer src="https://d10ygj8d5tvdkv.cloudfront.net/index.js"></script>
-```
+	```
+	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
+	<script type="module" async defer src="https://d10ygj8d5tvdkv.cloudfront.net/index.js"></script>
+	```
 
-The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version.
+	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version.
 
 2. If you have a js build system and want to include our javascript in that bundle you can do so via:
 	
@@ -40,6 +40,6 @@ The language parameter is optional, it will default to US English and will also 
 	
 	Then when you place only the custom element HTML tag in your page where you want it to appear:
 	
-```
-<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
-```
+	```
+	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
+	```
