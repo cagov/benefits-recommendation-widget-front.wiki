@@ -14,6 +14,11 @@ The custom element HTML should be placed wherever in your page you want the widg
 
 The javascript is small (xkb) and designed not to interfere with any page rendering activity. It will wait for all other page activity to complete then load and render itself.
 
+
+## Integration options
+
+You can choose which method you want to use to integrate the widget into your site
+
 1. If you want you can place both the component and the javascript together:
 	
 ```
