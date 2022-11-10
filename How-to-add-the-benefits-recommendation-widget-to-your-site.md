@@ -22,7 +22,7 @@ The javascript is small and designed not to interfere with any page rendering ac
 
 <a href="https://www.youtube.com/watch?v=9GI_PmDx27I"><img src="https://img.youtube.com/vi/9GI_PmDx27I/0.jpg"></a>
 
-Download video directly: https://user-images.githubusercontent.com/353360/200969014-c003a0f4-814b-4d40-9f2c-b0e7e45cfe3c.mov
+<a href="https://user-images.githubusercontent.com/353360/200969014-c003a0f4-814b-4d40-9f2c-b0e7e45cfe3c.mov">Download video directly</a>
 
 ### Integration instructions
 
@@ -33,4 +33,12 @@ We recommend integrating by placing the custom element and the script tag on you
 	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
 	```
 
+## Expected Behavior
 
+- The script is called with type module so it will not be retrieved or executed by browsers who do not support ES6 like Internet Explorer. This prevents those visitors from incurring any bandwidth or code execution costs from this widget. When legacy browsers encounter this code it is ignored and no widget content will be displayed to page visitors.
+- The client side script is lightweight and when integrated with the above script tag is told to defer loading until other assets have completed. This will prevent it from getting in the way of other page content rendering.
+- The widget code is a web component using a shadow DOM so its javascript and CSS are encapsulated in their own class and DOM and will not affect content on the page outside the benefits recommendation widget.
+- When the widget code executes it makes a call to retrieve the links to display from the benefits API.
+- The ODI team controls the links to display on each site and we will adjust the links returned based on their effectiveness to drive traffic as well as the willingness of the partner sites to receive traffic.
+- The API will only return links to State of California benefits programs.
+- If the API does not respond the widget will not display anything at all. This is expected during some moments when we want to throttle traffic to all our linked destinations.
