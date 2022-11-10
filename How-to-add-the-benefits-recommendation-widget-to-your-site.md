@@ -1,4 +1,4 @@
-The benefits recommendation widget provides a small set of recommended benefits and can be integrated into any site:
+The benefits recommendation widget provides links to a small set of recommended benefits. It can be integrated into any site:
 
 
 <img width="835" alt="Screen Shot 2022-09-28 at 4 37 56 PM" src="https://user-images.githubusercontent.com/353360/192906924-24f1c983-e71c-4087-a26c-86649af5b746.png">
