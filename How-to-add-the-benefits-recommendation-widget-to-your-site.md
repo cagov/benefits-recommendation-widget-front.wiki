@@ -41,40 +41,40 @@ We recommend integrating by placing the custom element and the script tag on you
 - When the widget code executes it makes a call to retrieve the links to display from the benefits API.
 - The ODI team controls the links to display on each site and we will adjust the links returned based on their effectiveness to drive traffic as well as the willingness of the partner sites to receive traffic.
 - The API will only return links to State of California benefits programs.
-- If the API does not respond the widget will not display anything at all. This is expected during some moments when we want to throttle traffic to all our linked destinations.
+- If the API does not respond, the widget will not display anything at all. This is expected during some moments when we want to throttle traffic to all our linked destinations.
 
 
 ## Safeguards
 
 We test the widget by adding it to web page code to see how it works in different environments. So far we have added it to exported frontend code extracted from the following environments:
 - ODI site
-- CA housing site covid-19 rent relief page
+- CA housing site COVID-19 rent relief page
 - EDD UI Claim status page
 
 ### Performance
-- The size of the widget js code is 6k gzipped
+- The size of the widget js code is 6k gzipped.
 
 ### Readability
-- The text presented in the widget meets our 6th grade readability targets
+- The text presented in the widget meets our 6th grade readability targets.
 
 ### Automated accessibility audit
-- The widget is run through automated accessibility audits using axe
+- The widget is run through automated accessibility audits using axe.
 
 ### Testing with screen reader
-- The widget is reviewed using the VoiceOver screenreader
+- The widget has been reviewed using the VoiceOver screenreader.
 
 ### Testing with keyboard only
-- All content in the widget is reachable with keyboard navigation shortcuts, does not require a mouse to navigate
+- All content in the widget is reachable with keyboard navigation shortcuts, and does not require a mouse to navigate.
 
 ### Testing at different screen sizes
-- Widget content is designed responsively to take up the limited space provided and reformat in smaller widths
+- Widget content is designed responsively to take up the limited space provided and reformat in smaller widths.
 
 ### Failure modes
-This widget is an presented on pages as a helpful additional activity but is not the main content on a page so it is designed to fail gracefully
-- older browsers which do not support web components: nothing will display
-- older browsers which do not support ES6 no code will be retrieved or executed and nothing will display
-- If JS errors occur or the API is unavailable the widget will not display
-- If our linked benefits partners want us to limit traffic some links may be removed so a smaller set will be displayed or no links will be returned and the widget will not display anything to the user. There will be no visible container or space displacement at all.
+This widget is an presented on pages as a helpful additional activity but is not the main content on a page so it is designed to fail gracefully.
+- In older browsers which do not support web components, nothing will display.
+- In older browsers which do not support ES6, no code will be retrieved or executed and nothing will display.
+- If JS errors occur or the API is unavailable, the widget will not display.
+- If our linked benefits partners want us to limit traffic, some links may be removed so a smaller set will be displayed, or no links will be returned and the widget will not display anything to the user. There will be no visible container or space displacement at all.
 
 ### Addressing problems
 We are available if an implementation partner requires specific behavior on their site. The widget can be quickly modified to meet new requirements.
