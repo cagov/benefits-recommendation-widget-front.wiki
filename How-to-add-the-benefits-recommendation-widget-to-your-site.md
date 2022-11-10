@@ -16,31 +16,14 @@ The custom element HTML should be placed wherever in your page you want the widg
 The javascript is small and designed not to interfere with any page rendering activity. It will wait for all other page activity to complete then load and render itself.
 
 
-## Integration options
+## Integration
 
-You can choose which method you want to use to integrate the widget into your site
-
-1. If you want you can place both the component and the javascript together:
+We recommend integrating by placing the custom element and the script tag on your page:
 	
 	```
 	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
 	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
 	```
 
-	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version.
+	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version (As soon as our translated versions are available).
 
-2. If you have a js build system and want to include our javascript in that bundle you can do so via:
-	
-	```
-	npm install @cagov/benefits-recommendation-widget
-	```
-	
-	```
-	import @cagov/benefits-recommendation-widget
-	```
-	
-	Then when you place only the custom element HTML tag in your page where you want it to appear:
-	
-	```
-	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
-	```
