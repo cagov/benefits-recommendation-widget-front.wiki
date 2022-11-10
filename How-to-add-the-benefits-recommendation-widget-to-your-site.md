@@ -29,10 +29,8 @@ Download video directly: https://user-images.githubusercontent.com/353360/200969
 We recommend integrating by placing the custom element and the script tag on your page:
 	
 	```
-	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
+	<cagov-benefits-recs></cagov-benefits-recs>
 	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
 	```
-
-	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version (As soon as our translated versions are available).
 
 
