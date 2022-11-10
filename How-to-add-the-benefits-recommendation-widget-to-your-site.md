@@ -18,6 +18,14 @@ The javascript is small and designed not to interfere with any page rendering ac
 
 ## Integration
 
+### Video demonstrating adding widget to a site
+
+<a href="https://www.youtube.com/watch?v=9GI_PmDx27I"><img src="https://img.youtube.com/vi/9GI_PmDx27I/0.jpg"></a>
+
+Download video directly: https://user-images.githubusercontent.com/353360/200969014-c003a0f4-814b-4d40-9f2c-b0e7e45cfe3c.mov
+
+### Integration instructions
+
 We recommend integrating by placing the custom element and the script tag on your page:
 	
 	```
@@ -27,10 +35,4 @@ We recommend integrating by placing the custom element and the script tag on you
 
 	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version (As soon as our translated versions are available).
 
-### Video demonstrating adding widget to a site
-
-<a href="https://www.youtube.com/watch?v=9GI_PmDx27I"><img src="https://img.youtube.com/vi/9GI_PmDx27I/0.jpg"></a>
-
-
-https://user-images.githubusercontent.com/353360/200969014-c003a0f4-814b-4d40-9f2c-b0e7e45cfe3c.mov
 
