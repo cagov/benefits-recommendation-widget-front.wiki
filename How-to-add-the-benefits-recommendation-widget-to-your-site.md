@@ -4,7 +4,7 @@ The benefits recommendation widget provides links to a small set of recommended 
 <img width="835" alt="Screen Shot 2022-09-28 at 4 37 56 PM" src="https://user-images.githubusercontent.com/353360/192906924-24f1c983-e71c-4087-a26c-86649af5b746.png">
 
 
-## How to integrate the widget code into your site
+## How to add the widget to your site
 
 There are two parts to the benefits recommendation widget:
 
@@ -18,7 +18,7 @@ The javascript is small and designed not to interfere with any page rendering ac
 
 ## Integration
 
-### Video demonstrating adding widget to a site
+### Video demonstration
 
 <a href="https://www.youtube.com/watch?v=9GI_PmDx27I"><img src="https://img.youtube.com/vi/9GI_PmDx27I/0.jpg"></a>
 
@@ -33,7 +33,7 @@ We recommend integrating by placing the custom element and the script tag on you
 	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
 	```
 
-## Expected Behavior
+## Expected behavior
 
 - The script is called with type module so it will not be retrieved or executed by browsers who do not support ES6 like Internet Explorer. This prevents those visitors from incurring any bandwidth or code execution costs from this widget. When legacy browsers encounter this code it is ignored and no widget content will be displayed to page visitors.
 - The client side script is lightweight and when integrated with the above script tag is told to defer loading until other assets have completed. This will prevent it from getting in the way of other page content rendering.
@@ -57,7 +57,7 @@ We test the widget by adding it to web page code to see how it works in differen
 ### Readability
 - The text presented in the widget meets our 6th grade readability targets
 
-### Automated Accessibility audit
+### Automated accessibility audit
 - The widget is run through automated accessibility audits using axe
 
 ### Testing with screen reader
