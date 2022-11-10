@@ -29,7 +29,7 @@ We recommend integrating by placing the custom element and the script tag on you
 
 ### Video demonstrating adding widget to a site
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9GI_PmDx27I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<a href="https://www.youtube.com/embed/9GI_PmDx27I"><img src="https://img.youtube.com/embed/9GI_PmDx27I.jpg" /></a>>
 
 
 https://user-images.githubusercontent.com/353360/200969014-c003a0f4-814b-4d40-9f2c-b0e7e45cfe3c.mov
