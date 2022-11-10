@@ -13,7 +13,7 @@ There are two parts to the benefits recommendation widget:
 
 The custom element HTML should be placed wherever in your page you want the widget to appear. It will size itself appropriately and inherit your fonts and basic site styles.
 
-The javascript is small (xkb) and designed not to interfere with any page rendering activity. It will wait for all other page activity to complete then load and render itself.
+The javascript is small and designed not to interfere with any page rendering activity. It will wait for all other page activity to complete then load and render itself.
 
 
 ## Integration options
@@ -24,7 +24,7 @@ You can choose which method you want to use to integrate the widget into your si
 	
 	```
 	<cagov-benefits-recs language="en-US"></cagov-benefits-recs>
-	<script type="module" async defer src="https://d10ygj8d5tvdkv.cloudfront.net/index.js"></script>
+	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
 	```
 
 	The language parameter is optional, it will default to US English and will also detect the language of page it is presented on to provide an appropriately translated version.
