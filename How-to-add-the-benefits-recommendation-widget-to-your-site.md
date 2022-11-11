@@ -30,7 +30,7 @@ We recommend integrating by placing the custom element and the script tag on you
 	
 	```
 	<cagov-benefits-recs></cagov-benefits-recs>
-	<script type="module" async defer src="https://d1c0zaf5iw40ns.cloudfront.net/index.js"></script>
+	<script type="module" async defer src="https://benefits-recommendation.innovation.ca.gov/index.js"></script>
 	```
 
 ## Expected behavior
