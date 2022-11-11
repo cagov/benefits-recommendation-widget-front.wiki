@@ -33,6 +33,16 @@ We recommend integrating by placing the custom element and the script tag on you
 	<script type="module" async defer src="https://benefits-recommendation.innovation.ca.gov/index.js"></script>
 	```
 
+## Domains used
+
+The summary of domains used by the widget are:
+1. https://benefits-recommendation.innovation.ca.gov
+2. https://k61aw4mwkc.execute-api.us-west-1.amazonaws.com
+
+The first domain is used to retrieve the javascript file: https://benefits-recommendation.innovation.ca.gov/index.js
+
+Then the javascript client side code will retrieve the set of links with a GET request to: https://k61aw4mwkc.execute-api.us-west-1.amazonaws.com/benefits this is followed by some POST events recording user interactions like clicks on links which POST to: https://k61aw4mwkc.execute-api.us-west-1.amazonaws.com/event
+
 ## Expected behavior
 
 - The script is called with type module so it will not be retrieved or executed by browsers who do not support ES6 like Internet Explorer. This prevents those visitors from incurring any bandwidth or code execution costs from this widget. When legacy browsers encounter this code it is ignored and no widget content will be displayed to page visitors.
